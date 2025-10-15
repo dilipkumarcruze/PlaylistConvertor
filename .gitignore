@@ -1,0 +1,9 @@
+/playlistConvertor/
+# Ignore application properties
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+
+# Ignore logs, tmp, etc.
+*.log
+/tmp/
+/target/
